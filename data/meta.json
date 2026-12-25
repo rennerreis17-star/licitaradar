@@ -1,34 +1,34 @@
 {
- "atualizado": "2026-12-24T13:26:50-03:00",
- "total": 19750,
+ "atualizado": "2026-12-24T22:17:13-03:00",
+ "total": 19819,
  "por_uf": {
-  "AC": 51,
+  "AC": 50,
   "AL": 166,
-  "AM": 195,
-  "AP": 58,
-  "BA": 1442,
-  "CE": 803,
+  "AM": 198,
+  "AP": 57,
+  "BA": 1448,
+  "CE": 806,
   "DF": 366,
-  "ES": 360,
+  "ES": 361,
   "GO": 823,
-  "MA": 250,
-  "MG": 2991,
+  "MA": 251,
+  "MG": 3003,
   "MS": 421,
-  "MT": 256,
-  "PA": 374,
-  "PB": 330,
-  "PE": 557,
-  "PI": 266,
-  "PR": 1434,
-  "RJ": 808,
-  "RN": 322,
-  "RO": 250,
+  "MT": 259,
+  "PA": 378,
+  "PB": 334,
+  "PE": 561,
+  "PI": 269,
+  "PR": 1436,
+  "RJ": 810,
+  "RN": 324,
+  "RO": 252,
   "RR": 55,
-  "RS": 1704,
-  "SC": 1492,
-  "SE": 191,
-  "SP": 3419,
-  "TO": 366
+  "RS": 1708,
+  "SC": 1494,
+  "SE": 192,
+  "SP": 3430,
+  "TO": 367
  },
  "modalidades": [
   6,
@@ -39,10 +39,9 @@
   12
  ],
  "janela_dias": 60,
- "completo": false,
+ "completo": true,
  "erros": [
-  "busca página 21: HTTP Error 400: Bad Request",
-  "modalidade 6: algumas páginas não vieram"
+  "busca página 21: HTTP Error 400: Bad Request"
  ],
- "duracao_s": 1378
+ "duracao_s": 2081
 }
