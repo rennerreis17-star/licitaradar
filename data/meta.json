@@ -1,34 +1,34 @@
 {
- "atualizado": "2026-12-27T13:06:26-03:00",
- "total": 19878,
+ "atualizado": "2026-12-27T22:00:25-03:00",
+ "total": 19886,
  "por_uf": {
   "AC": 50,
   "AL": 170,
-  "AM": 191,
+  "AM": 194,
   "AP": 57,
   "BA": 1451,
   "CE": 806,
   "DF": 368,
   "ES": 362,
   "GO": 823,
-  "MA": 250,
+  "MA": 252,
   "MG": 3034,
   "MS": 424,
   "MT": 259,
   "PA": 380,
   "PB": 334,
   "PE": 566,
-  "PI": 270,
-  "PR": 1443,
+  "PI": 271,
+  "PR": 1442,
   "RJ": 811,
   "RN": 321,
   "RO": 253,
   "RR": 56,
-  "RS": 1714,
+  "RS": 1715,
   "SC": 1499,
   "SE": 192,
   "SP": 3431,
-  "TO": 363
+  "TO": 365
  },
  "modalidades": [
   6,
@@ -39,9 +39,10 @@
   12
  ],
  "janela_dias": 60,
- "completo": true,
+ "completo": false,
  "erros": [
-  "busca página 21: HTTP Error 400: Bad Request"
+  "busca página 21: HTTP Error 400: Bad Request",
+  "modalidade 6: algumas páginas não vieram"
  ],
- "duracao_s": 1473
+ "duracao_s": 1584
 }
